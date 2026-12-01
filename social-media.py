@@ -25,17 +25,13 @@ diff = repo.git.diff('HEAD~1..HEAD', name_only=True)
 split_lines = diff.splitlines()
 
 # Link to the specific post instead of to the homepage
-# So search for .md files and remove any from about/ or README
+# Only trip posts are announced: site pages (About, Privacy, Contact) and README are not,
 # then reformat the path to match what you'll see in prod
-md_filtered_list = list(filter(lambda x: '.md' in x, split_lines))
+md_filtered_list = [md for md in split_lines if md.startswith('content/trips/') and md.endswith('.md')]
 
-for md in md_filtered_list:
-    if ('about' in md or md == 'README.md'):
-        md_filtered_list.remove(md)
-
-# The run.sh script checks to make sure there's a change to .md but if we *only* change about/README, we should skip posting
+# The run.sh script checks to make sure there's a change to .md but if no trip post changed, we should skip posting
 if len(md_filtered_list) == 0:
-    print('Did not find any md files besides About or README. Exiting early.')
+    print('Did not find any changed trip posts. Exiting early.')
     quit()
 
 new_posts = []
