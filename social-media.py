@@ -65,8 +65,9 @@ for blog_post in md_filtered_list:
     post_metadata['tags'] = tags
 
     titleStart = fileString.find('title:')
-    titleEnd = fileString.find('\n', titleStart) - 1
-    title = fileString[titleStart:titleEnd].replace('title: "', '')
+    titleEnd = fileString.find('\n', titleStart)
+    # Handles both `title: "Quoted"` and `title: Unquoted`
+    title = fileString[titleStart + len('title:'):titleEnd].strip().strip('"\'')
     post_metadata['title'] = title
 
     # Get the first paragraph-ish out of the blog content
