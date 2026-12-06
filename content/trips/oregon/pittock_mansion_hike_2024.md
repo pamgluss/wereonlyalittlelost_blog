@@ -13,23 +13,23 @@ Or, you could take a nice hike! We elected to do [this route](https://www.alltra
 
 Here's how our hike went:
 
-![pittock_mansion_route](/images/oregon/pittock_mansion_route.png)
+![pittock_mansion_route](https://pub-6552d22062234bd394ccc7a815d71ba7.r2.dev/images/oregon/pittock_mansion_route.png)
 
 It's a pretty nice hike for basically being in the city. A lot of wildflowers and big trees. We just parked on the side of the road there and walked to the trailhead.
 
-![pittock_mansion_trees](/images/oregon/pittock_mansion_trees.png)
+![pittock_mansion_trees](https://pub-6552d22062234bd394ccc7a815d71ba7.r2.dev/images/oregon/pittock_mansion_trees.png)
 
-![pittock_mansion_flowers](/images/oregon/pittock_mansion_flowers.png)
+![pittock_mansion_flowers](https://pub-6552d22062234bd394ccc7a815d71ba7.r2.dev/images/oregon/pittock_mansion_flowers.png)
 
 I didn't really take many pictures during the hike because we were talking so much.
 
 At the actual mansion there's a nice overlook of Portland and Mount Hood. This is definitely worth seeing and we were so lucky it was a beautiful clear day.
 
-![pittock_mansion_city_overlook](/images/oregon/pittock_mansion_city_overlook.png)
+![pittock_mansion_city_overlook](https://pub-6552d22062234bd394ccc7a815d71ba7.r2.dev/images/oregon/pittock_mansion_city_overlook.png)
 
 There's the house and grounds itself which also has an interesting history. It costs extra to go inside so we didn't bother.
 
-![pittock_mansion_house](/images/oregon/pittock_mansion_house.png)
+![pittock_mansion_house](https://pub-6552d22062234bd394ccc7a815d71ba7.r2.dev/images/oregon/pittock_mansion_house.png)
 
 Then we just headed back the way we came to get back to our cars.
 
