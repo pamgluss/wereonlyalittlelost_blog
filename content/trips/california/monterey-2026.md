@@ -6,8 +6,7 @@ tags: [ "Monterey 2026", "California" ]
 ---
 It's my third year in a row running the [Monterey Bay Half Marathon](https://www.montereybayhalfmarathon.org/) which is a super fun race and a great race for your first half. I like it because it's basically flat, at sea level, has amazing views, and my husband and I get a great weekend out of it to boot!
 
-Monterey is so expensive, we've typically stayed in motels. 
-[Sea Breeze Inn and Cottages](https://www.seabreezeinnandcottages.com/) is definitely a motel but it's really conveniently located to the 4 mile mark of the race and the local area has great restaurants and cafes. I also like that our room had a kitchenette so we could make leftovers for dinner and our own breakfast in the morning to save some money. 
+Monterey is so expensive, we've typically stayed in motels. [Sea Breeze Inn and Cottages](https://www.seabreezeinnandcottages.com/) is definitely a motel but it's really conveniently located to the 4 mile mark of the race and the local area has great restaurants and cafes. I also like that our room had a kitchenette so we could make leftovers for dinner and our own breakfast in the morning to save some money. 
 
 For our day out Saturday, we started with non hotel coffee at [Captain + Stoker](https://www.captainandstoker.com/) and got some tasty coffee, pastries and beans to bring home. 
 
@@ -27,8 +26,7 @@ This tree is the emblem of Pacific Grove and there was a line to get a photo wit
 
 There is a fancy golf course [Pacific Grove Golf Links](https://www.playpacificgrove.com/) my husband hopes to golf at some day. Along with it are some restaurants, little stores and a deli. Which was perfect for us, we were starving and stopped to get sandwiches.
 
-Since we ended the drive at Carmel-by-the-Sea I wanted us to go see the mission there 
-[Carmel Mission Basilica](http://www.carmelmission.org/). We cut it a little close on timing and there was a wedding there so we couldn't go into the Basilica itself. 
+Since we ended the drive at Carmel-by-the-Sea I wanted us to go see the mission there [Carmel Mission Basilica](http://www.carmelmission.org/). We cut it a little close on timing and there was a wedding there so we couldn't go into the Basilica itself. 
 
 Still, we walked around the outside and some of the exhibits.
 
@@ -38,8 +36,7 @@ Still, we walked around the outside and some of the exhibits.
 
 I think it's absolutely worth a visit and the history is so interesting! 
 
-At this point we were into the evening. My husband made a reservation at 
-[Bistro Moulin](http://www.bistromoulin.com/), a French/Italian fusion spot. We got the escargot and I got the seafood paella. It was nice, very cozy and the waitress was very friendly.
+At this point we were into the evening. My husband made a reservation at [Bistro Moulin](http://www.bistromoulin.com/), a French/Italian fusion spot. We got the escargot and I got the seafood paella. It was nice, very cozy and the waitress was very friendly.
 
 We headed to bed early so I could wake up bright and early for my run! 
 
