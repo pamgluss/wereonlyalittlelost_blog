@@ -142,3 +142,88 @@
 .ad-slot:has(ins[data-ad-status="unfilled"]) {
   display: none;
 }
+
+/* Secondary button: matches the app's secondary variant (white, yellow outline). */
+.btn-secondary {
+  display: inline-block;
+  padding: .5rem 1.25rem;
+  font-size: .875rem;
+  font-weight: 700;
+  color: #2e2e2e;
+  text-decoration: none;
+  background: #fff;
+  border: 2px solid #efd105;
+  border-radius: .5rem;
+  transition: background-color .15s ease;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  background: #efd105;
+}
+
+.btn-secondary:active {
+  opacity: .7;
+}
+
+/* Small square preview beside each post on the home page. */
+.post-thumb {
+  display: block;
+  width: 5rem;
+  height: 5rem;
+  overflow: hidden;
+  border-radius: .5rem;
+  background: #eee;
+}
+
+.post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .2s ease;
+}
+
+a.post-thumb:hover img {
+  transform: scale(1.05);
+}
+
+@media screen and (min-width: 48em) {
+  .post-thumb {
+    width: 9rem;
+    height: 9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-secondary,
+  .post-thumb img {
+    transition: none;
+  }
+}
+
+/* Card-wide links (trips and trip entries): hovering anywhere on the card fills its button. */
+.list-card:hover .btn-secondary,
+.list-card a:focus-visible .btn-secondary,
+.page-section:hover .btn-secondary,
+.page-section a:focus-visible .btn-secondary {
+  background: #efd105;
+}
+
+/* Trips page sort control */
+.section-sort select {
+  padding: .4rem 2rem .4rem .75rem;
+  font: inherit;
+  font-size: .875rem;
+  color: #2e2e2e;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232e2e2e' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right .6rem center / .9rem;
+  border: 2px solid #efd105;
+  border-radius: .5rem;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.section-sort select:focus-visible {
+  outline: 2px solid #2e2e2e;
+  outline-offset: 2px;
+}
