@@ -1,21 +1,50 @@
 {{ define "main" }}
+  {{ $sections := .Page.Sections.ByTitle }}
   <article class="pa3 pa4-ns nested-copy-line-height nested-img">
-    <section class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy mid-gray">
-      {{- .Content -}}
-    </section>
-    <section class="flex-ns flex-wrap justify-around mt5">
-      {{ range .Page.Sections }}
-        <div class="page-section relative w-100 w-30-l mb4 bg-white">
-          <a href="{{ .Permalink }}" class="link black dim">
-            <div class="relative w-100 mb4 bg-white nested-copy-line-height">
-              <div class="bg-white mb4 pa4 gray overflow-hidden">
-                <h1 class="f3 near-black">
-                    {{ .Title }}
+    {{/* Skip the intro block when the page has no body text (a blank line still counts as content). */}}
+    {{ if trim (string .Content) " \n\r\t" }}
+      <section class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy mid-gray">
+        {{- .Content -}}
+      </section>
+    {{ end }}
+    {{/* Sorting happens in the browser (js/section-sort.js); the server renders A–Z. */}}
+    {{ if gt (len $sections) 2 }}
+      <div class="section-sort mw7 center mt3 tr" data-section-sort hidden>
+        <label for="section-sort-select" class="f6 mid-gray mr2">Sort by</label>
+        <select id="section-sort-select">
+          <option value="az">A–Z</option>
+          <option value="za">Z–A</option>
+          <option value="most">Most posts</option>
+          <option value="fewest">Fewest posts</option>
+        </select>
+      </div>
+    {{ end }}
+    <section class="mw7 center mt3" data-section-list>
+      {{ range $sections }}
+        {{ $posts := .RegularPagesRecursive.ByDate.Reverse }}
+        {{ $latest := index $posts 0 }}
+        <div class="page-section relative w-100 mb4 bg-white"
+             data-title="{{ lower .Title }}"
+             data-count="{{ len $posts }}">
+          <a href="{{ .Permalink }}" class="link black">
+            <div class="bg-white pa4 gray overflow-hidden nested-copy-line-height">
+              <div>
+                <h1 class="f3 near-black mt0 mb2">
+                  {{ .Title }}
                 </h1>
-
-                <p>
-                  {{ .Description }}
-                </p>
+                {{ with .Description }}
+                  <p class="mt0">{{ . }}</p>
+                {{ end }}
+                {{ with $latest }}
+                  <p class="f6 mid-gray mb0">
+                    {{ len $posts }} {{ cond (eq (len $posts) 1) "post" "posts" }}
+                    · Latest: {{ .Title }}, {{ .Date.Format "Jan 2006" }}
+                  </p>
+                {{ end }}
+                {{/* The whole card is the link, so this is a span styled as the button. */}}
+                <div class="tr mt3">
+                  <span class="btn-secondary">See Posts</span>
+                </div>
               </div>
             </div>
           </a>
@@ -24,4 +53,6 @@
     </section>
     {{- template "_internal/pagination.html" . -}}
   </article>
+  {{ $sort := resources.Get "js/section-sort.js" | minify | fingerprint }}
+  <script src="{{ $sort.RelPermalink }}" integrity="{{ $sort.Data.Integrity }}" defer></script>
 {{ end }}

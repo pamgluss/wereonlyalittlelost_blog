@@ -1,0 +1,13 @@
+{{/* Returns the URL of a post's preview image: preview_image from front matter if set,
+     otherwise the first markdown image in the post body. Returns "" if there is neither.
+     preview_image only affects the preview; featured_image is the post page's banner. */}}
+{{- $src := .Params.preview_image | default "" -}}
+{{- if not $src -}}
+  {{- with findRE `!\[[^\]]*\]\(([^)\s]+)` .RawContent 1 -}}
+    {{- $src = replaceRE `!\[[^\]]*\]\(([^)\s]+).*` "$1" (index . 0) -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $src (not (hasPrefix $src "http")) -}}
+  {{- $src = (trim $src "/") | absURL -}}
+{{- end -}}
+{{- return $src -}}
